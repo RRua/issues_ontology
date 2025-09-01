@@ -1,0 +1,544 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology">
+    <Prefix name="" IRI="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AnalysisTool"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FunctionalIssue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Issue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IssueCategory"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IssueDetection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Language"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PerformanceImpactCategory"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PerformanceIssue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Platform"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Severity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#appliesToLanguage"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#appliesToPlatform"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#detectedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasIssueCategory"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPerformanceImpact"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isSubcategoryOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#language"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#refersToIssue"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#withSeverity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#expectedFix"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#fileExtension"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#issueID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#reference"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ADoctor_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#APIMisuse_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Android_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BuildOptimization_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#C_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Chimera_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CodeSmell_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Concurrency_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DAAP_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DataAccess_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DataManipulation_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Detekt_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Droidlens_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ecoandroid_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Energy_Impact"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Error_Severity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Groovy_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IOS_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Infer_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#JavaScript_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Java_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Kotlin_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Leafactor_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lint_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Linux_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MacOS_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Memory_Impact"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Network_Impact"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ObsoleteSolution_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PMD_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Paprika_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Python_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RPCIPC_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ResourceManagement_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Runtime_Impact"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SQLInLoop"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SQLInLoop_Issue"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Scala_Language"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SpotbugFBContrib_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Spotbugs_Tool"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Storage_Impact"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SuboptimalAlgorithm_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Universal_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#UnnecessaryComputation_Category"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Warning_Severity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Windows_Platform"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#xAL_Tool"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#FunctionalIssue"/>
+        <Class IRI="#Issue"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PerformanceIssue"/>
+        <Class IRI="#Issue"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#ADoctor_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#APIMisuse_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#Android_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#BuildOptimization_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#C_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Chimera_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#CodeSmell_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#Concurrency_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#DAAP_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#DataAccess_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#DataManipulation_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Detekt_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Droidlens_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Ecoandroid_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceImpactCategory"/>
+        <NamedIndividual IRI="#Energy_Impact"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Severity"/>
+        <NamedIndividual IRI="#Error_Severity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#Groovy_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#IOS_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Infer_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#JavaScript_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#Java_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#Kotlin_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Leafactor_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Lint_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#Linux_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#MacOS_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceImpactCategory"/>
+        <NamedIndividual IRI="#Memory_Impact"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceImpactCategory"/>
+        <NamedIndividual IRI="#Network_Impact"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#ObsoleteSolution_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#PMD_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Paprika_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#Python_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#RPCIPC_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#ResourceManagement_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceImpactCategory"/>
+        <NamedIndividual IRI="#Runtime_Impact"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceIssue"/>
+        <NamedIndividual IRI="#SQLInLoop_Issue"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Language"/>
+        <NamedIndividual IRI="#Scala_Language"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#SpotbugFBContrib_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#Spotbugs_Tool"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PerformanceImpactCategory"/>
+        <NamedIndividual IRI="#Storage_Impact"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#SuboptimalAlgorithm_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#Universal_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#IssueCategory"/>
+        <NamedIndividual IRI="#UnnecessaryComputation_Category"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Severity"/>
+        <NamedIndividual IRI="#Warning_Severity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Platform"/>
+        <NamedIndividual IRI="#Windows_Platform"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AnalysisTool"/>
+        <NamedIndividual IRI="#xAL_Tool"/>
+    </ClassAssertion>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#isSubcategoryOf"/>
+    </TransitiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#appliesToLanguage"/>
+        <Class IRI="#Issue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#appliesToPlatform"/>
+        <Class IRI="#Issue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#detectedBy"/>
+        <Class IRI="#IssueDetection"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasIssueCategory"/>
+        <Class IRI="#Issue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPerformanceImpact"/>
+        <Class IRI="#PerformanceIssue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isSubcategoryOf"/>
+        <Class IRI="#IssueCategory"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#language"/>
+        <Class IRI="#IssueDetection"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#refersToIssue"/>
+        <Class IRI="#IssueDetection"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#withSeverity"/>
+        <Class IRI="#IssueDetection"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#appliesToLanguage"/>
+        <Class IRI="#Language"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#appliesToPlatform"/>
+        <Class IRI="#Platform"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#detectedBy"/>
+        <Class IRI="#AnalysisTool"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasIssueCategory"/>
+        <Class IRI="#IssueCategory"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPerformanceImpact"/>
+        <Class IRI="#PerformanceImpactCategory"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSubcategoryOf"/>
+        <Class IRI="#IssueCategory"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#language"/>
+        <Class IRI="#Language"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#refersToIssue"/>
+        <Class IRI="#Issue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#withSeverity"/>
+        <Class IRI="#Severity"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#fileExtension"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#description"/>
+        <Class IRI="#Issue"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#expectedFix"/>
+        <Class IRI="#Issue"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#fileExtension"/>
+        <Class IRI="#Language"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#issueID"/>
+        <Class IRI="#Issue"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#reference"/>
+        <Class IRI="#Issue"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#expectedFix"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#fileExtension"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#issueID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#reference"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

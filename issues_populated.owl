@@ -1,0 +1,4062 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology"
+         xmlns="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology#">
+
+<owl:Ontology rdf:about="http://www.semanticweb.org/rar9993/ontologies/2025/7/performance_issues_ontology"/>
+
+<owl:ObjectProperty rdf:about="#appliesToLanguage">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="#Language"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#appliesToPlatform">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="#Platform"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#detectedBy">
+  <rdfs:domain rdf:resource="#IssueDetection"/>
+  <rdfs:range rdf:resource="#AnalysisTool"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasIssueCategory">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="#IssueCategory"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasPerformanceImpact">
+  <rdfs:domain rdf:resource="#PerformanceIssue"/>
+  <rdfs:range rdf:resource="#PerformanceImpactCategory"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#isSubcategoryOf">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+  <rdfs:domain rdf:resource="#IssueCategory"/>
+  <rdfs:range rdf:resource="#IssueCategory"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#language">
+  <rdfs:domain rdf:resource="#IssueDetection"/>
+  <rdfs:range rdf:resource="#Language"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#refersToIssue">
+  <rdfs:domain rdf:resource="#IssueDetection"/>
+  <rdfs:range rdf:resource="#Issue"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#withSeverity">
+  <rdfs:domain rdf:resource="#IssueDetection"/>
+  <rdfs:range rdf:resource="#Severity"/>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#description">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#expectedFix">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#fileExtension">
+  <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+  <rdfs:domain rdf:resource="#Language"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#issueID">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#reference">
+  <rdfs:domain rdf:resource="#Issue"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#AnalysisTool"/>
+
+<owl:Class rdf:about="#FunctionalIssue">
+  <rdfs:subClassOf rdf:resource="#Issue"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Issue"/>
+
+<owl:Class rdf:about="#IssueCategory"/>
+
+<owl:Class rdf:about="#IssueDetection"/>
+
+<owl:Class rdf:about="#Language"/>
+
+<owl:Class rdf:about="#PerformanceImpactCategory"/>
+
+<owl:Class rdf:about="#PerformanceIssue">
+  <rdfs:subClassOf rdf:resource="#Issue"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Platform"/>
+
+<owl:Class rdf:about="#Severity"/>
+
+<owl:NamedIndividual rdf:about="#ADoctor_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#APIMisuse_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Android_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BuildOptimization_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#C_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CodeSmell_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Concurrency_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DataAccess_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DataManipulation_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Energy_Impact">
+  <rdf:type rdf:resource="#PerformanceImpactCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Error_Severity">
+  <rdf:type rdf:resource="#Severity"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Groovy_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#IOS_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#JavaScript_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Java_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kotlin_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Linux_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MacOS_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Memory_Impact">
+  <rdf:type rdf:resource="#PerformanceImpactCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Network_Impact">
+  <rdf:type rdf:resource="#PerformanceImpactCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ObsoleteSolution_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Python_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RPCIPC_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ResourceManagement_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Runtime_Impact">
+  <rdf:type rdf:resource="#PerformanceImpactCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SQLInLoop"/>
+
+<owl:NamedIndividual rdf:about="#SQLInLoop_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SQLInLoop</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Scala_Language">
+  <rdf:type rdf:resource="#Language"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SpotbugFBContrib_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Storage_Impact">
+  <rdf:type rdf:resource="#PerformanceImpactCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SuboptimalAlgorithm_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Universal_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnnecessaryComputation_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Warning_Severity">
+  <rdf:type rdf:resource="#Severity"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Windows_Platform">
+  <rdf:type rdf:resource="#Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GeneralProblem_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_Tool">
+  <rdf:type rdf:resource="#AnalysisTool"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SlowForLoop_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SlowForLoop</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_SlowForLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_SlowForLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DrawAllocation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DrawAllocation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_DrawAllocation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_DrawAllocation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Leafactor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_DrawAllocation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_DrawAllocation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Recycle_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#APIMisuse_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recycle</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_Recycle_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_Recycle_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Leafactor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#WakeLock_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#Concurrency_Category"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WakeLock</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_WakeLock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_WakeLock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_WakeLock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_WakeLock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_WakeLock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Leafactor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#WakelockTimeout_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WakelockTimeout</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_WakelockTimeout_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ViewHolder_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ViewHolder</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_ViewHolder_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_ViewHolder_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Leafactor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ObsoleteLayoutParam_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ObsoleteLayoutParam</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_ObsoleteLayoutParam_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Leafactor_ObsoleteLayoutParam_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Leafactor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BLOBClass_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BLOBClass</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_BLOBClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_BLOBClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SwissArmyKnife_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SwissArmyKnife</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_SwissArmyKnife_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_SwissArmyKnife_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Longmethod_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Longmethod</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_Longmethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_Longmethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ComplexClass_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ComplexClass</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_ComplexClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_ComplexClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InternalGetterSetter_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InternalGetterSetter</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_InternalGetterSetter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MemberIgnoringMethod_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MemberIgnoringMethod</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_MemberIgnoringMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_MemberIgnoringMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_MemberIgnoringMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_MemberIgnoringMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_MemberIgnoringMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NoLowMemoryResolver_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NoLowMemoryResolver</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_NoLowMemoryResolver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_NoLowMemoryResolver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_NoLowMemoryResolver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_NoLowMemoryResolver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_NoLowMemoryResolver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LeakingInnerClass_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LeakingInnerClass</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_LeakingInnerClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnsuitedLRUCacheSize_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnsuitedLRUCacheSize</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_UnsuitedLRUCacheSize_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HashmapUsage_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HashmapUsage</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_HashmapUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Overdraw_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Overdraw</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_Overdraw_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UIOverdraw_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UIOverdraw</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_UIOverdraw_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UIOverdraw_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_UIOverdraw_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_UIOverdraw_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InvalidatewithoutRect_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InvalidatewithoutRect</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_InvalidatewithoutRect_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_InvalidatewithoutRect_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_InvalidatewithoutRect_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnsupportedHardwareAcceleration_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnsupportedHardwareAcceleration</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_UnsupportedHardwareAcceleration_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_UnsupportedHardwareAcceleration_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_UnsupportedHardwareAcceleration_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HeavyAsyncTask_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#Concurrency_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HeavyAsyncTask</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_HeavyAsyncTask_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_HeavyAsyncTask_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_HeavyAsyncTask_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HeavyServiceStart_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HeavyServiceStart</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_HeavyServiceStart_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_HeavyServiceStart_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_HeavyServiceStart_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HeavyBroadcastReceiver_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HeavyBroadcastReceiver</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_HeavyBroadcastReceiver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Droidlens_HeavyBroadcastReceiver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Droidlens_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_HeavyBroadcastReceiver_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BitmapFormatUsage_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BitmapFormatUsage</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Paprika_BitmapFormatUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Paprika_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_BitmapFormatUsage_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnclosedCloseable_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnclosedCloseable</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_UnclosedCloseable_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_UnclosedCloseable_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_UnclosedCloseable_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CameraLeak_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CameraLeak</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_CameraLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_CameraLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_CameraLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MediaLeak_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MediaLeak</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_MediaLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_MediaLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_MediaLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LeakingThread_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LeakingThread</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_LeakingThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_LeakingThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LeakingThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_LeakingThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LeakingHandler_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LeakingHandler</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_LeakingHandler_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LeakingHandler_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_LeakingHandler_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DataTransmissionWithoutCompression_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DataTransmissionWithoutCompression</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_DataTransmissionWithoutCompression_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_DataTransmissionWithoutCompression_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_DataTransmissionWithoutCompression_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#VacuousBackgroundService_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VacuousBackgroundService</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_VacuousBackgroundService_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LifecycleContainment_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LifecycleContainment</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_LifecycleContainment_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_LifecycleContainment_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#EarlyResourceBinding_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EarlyResourceBinding</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_EarlyResourceBinding_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ImmortalityBug_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ImmortalityBug</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#xAL_ImmortalityBug_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#xAL_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RigidAlarmManager_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RigidAlarmManager</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_RigidAlarmManager_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_RigidAlarmManager_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientSQLQuery_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientSQLQuery</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_InefficientSQLQuery_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DebuggableRelease_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DebuggableRelease</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_DebuggableRelease_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_DebuggableRelease_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientDataFormatAndParser_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientDataFormatAndParser</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_InefficientDataFormatAndParser_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_InefficientDataFormatAndParser_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MemoizationChance_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MemoizationChance</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_MemoizationChance_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DynamicWaitTime_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DynamicWaitTime</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_DynamicWaitTime_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InfoWarningFCM_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#EnergyProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InfoWarningFCM</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#EnergyProblem_Category">
+  <rdf:type rdf:resource="#IssueCategory"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_InfoWarningFCM_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PassiveProviderLocation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PassiveProviderLocation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_PassiveProviderLocation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SSLSessionCaching_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SSLSessionCaching</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_SSLSessionCaching_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#URLCaching_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URLCaching</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_URLCaching_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CheckLayoutSize_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CheckLayoutSize</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_CheckLayoutSize_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CheckMetadata_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CheckMetadata</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_CheckMetadata_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CheckNetwork_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CheckNetwork</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_CheckNetwork_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DirtyRendering_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#EnergyProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DirtyRendering</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ecoandroid_DirtyRendering_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Ecoandroid_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ExcessiveLoopCallsDetector_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ExcessiveLoopCallsDetector</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Chimera_ExcessiveLoopCallsDetector_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Chimera_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NestedWeight_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NestedWeight</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_NestedWeight_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_NestedWeight_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ConfigChanges_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Energy_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ConfigChanges</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Adoctor_ConfigChanges_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Adoctor_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_ConfigChanges_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DroppedData_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DroppedData</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_DroppedData_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CollectionOfBitmaps_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CollectionOfBitmaps</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_CollectionOfBitmaps_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CollectionOfViews_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CollectionOfViews</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_CollectionOfViews_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StaticBitmap_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StaticBitmap</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_StaticBitmap_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_StaticBitmap_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StaticContext_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StaticContext</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_StaticContext_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_StaticContext_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StaticView_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StaticView</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DAAP_StaticView_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#DAAP_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_StaticView_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StaticFieldLeak_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StaticFieldLeak</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_StaticFieldLeak_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UselessStringValueOf_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UselessStringValueOf</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UselessStringValueOf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AppendCharacterWithChar_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AppendCharacterWithChar</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AppendCharacterWithChar_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AvoidArrayLoops_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AvoidArrayLoops</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AvoidArrayLoops_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_AvoidArrayLoops_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AvoidCalendarDateCreation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AvoidCalendarDateCreation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AvoidCalendarDateCreation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AvoidFileStream_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AvoidFileStream</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AvoidFileStream_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_AvoidFileStream_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AvoidInstantiatingObjectsInLoops_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AvoidInstantiatingObjectsInLoops</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AvoidInstantiatingObjectsInLoops_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_AvoidInstantiatingObjectsInLoops_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BigIntegerInstantiation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BigIntegerInstantiation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_BigIntegerInstantiation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ConsecutiveAppendsShouldReuse_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ConsecutiveAppendsShouldReuse</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_ConsecutiveAppendsShouldReuse_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ConsecutiveLiteralAppends_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ConsecutiveLiteralAppends</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_ConsecutiveLiteralAppends_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientEmptyStringCheck_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientEmptyStringCheck</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_InefficientEmptyStringCheck_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientStringBuffering_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientStringBuffering</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_InefficientStringBuffering_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_InefficientStringBuffering_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InsufficientStringBufferDeclaration_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InsufficientStringBufferDeclaration</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_InsufficientStringBufferDeclaration_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#OptimizableToArrayCall_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OptimizableToArrayCall</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_OptimizableToArrayCall_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RedundantFieldInitializer_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RedundantFieldInitializer</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_RedundantFieldInitializer_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StringInstantiation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StringInstantiation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_StringInstantiation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_StringInstantiation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StringToString_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StringToString</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_StringToString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_StringToString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#TooFewBranchesForSwitch_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TooFewBranchesForSwitch</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_TooFewBranchesForSwitch_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseArrayListInsteadOfVector_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseArrayListInsteadOfVector</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseArrayListInsteadOfVector_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseArraysAsList_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseArraysAsList</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseArraysAsList_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseIndexOfChar_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseIndexOfChar</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseIndexOfChar_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UseIndexOfChar_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseIOStreamsWithApacheCommonsFileItem_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#APIMisuse_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseIOStreamsWithApacheCommonsFileItem</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseIOStreamsWithApacheCommonsFileItem_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseStringBufferForStringAppends_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseStringBufferForStringAppends</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseStringBufferForStringAppends_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseStringBufferLength_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseStringBufferLength</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseStringBufferLength_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AddEmptyString_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AddEmptyString</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_AddEmptyString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_AddEmptyString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UselessParent_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UselessParent</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UselessParent_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UselessLeaf_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UselessLeaf</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UselessLeaf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AnimatorKeep_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AnimatorKeep</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_AnimatorKeep_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ObsoleteSdkInt_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ObsoleteSdkInt</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_ObsoleteSdkInt_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DuplicateDivider_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DuplicateDivider</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_DuplicateDivider_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseValueOf_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseValueOf</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UseValueOf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PMD_UseValueOf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#PMD_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UseValueOf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnpackedNativeCode_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnpackedNativeCode</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UnpackedNativeCode_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnusedResources_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnusedResources</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UnusedResources_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnusedIds_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnusedIds</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UnusedIds_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientWeight_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientWeight</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_InefficientWeight_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DisableBaselineAlignment_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DisableBaselineAlignment</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_DisableBaselineAlignment_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MergeRootFrame_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MergeRootFrame</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_MergeRootFrame_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DevModeObsolete_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DevModeObsolete</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_DevModeObsolete_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LifecycleAnnotationProcessorWithJava8_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LifecycleAnnotationProcessorWithJava8</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LifecycleAnnotationProcessorWithJava8_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AnnotationProcessorOnCompilePath_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AnnotationProcessorOnCompilePath</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_AnnotationProcessorOnCompilePath_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LogConditional_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LogConditional</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LogConditional_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#WearableBindListener_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WearableBindListener</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_WearableBindListener_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UsableSpace_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UsableSpace</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UsableSpace_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#VectorPath_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VectorPath</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_VectorPath_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnusedNamespace_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnusedNamespace</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UnusedNamespace_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RedundantNamespace_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RedundantNamespace</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_RedundantNamespace_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ViewTag_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ViewTag</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_ViewTag_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#TooManyViews_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TooManyViews</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_TooManyViews_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#TooDeepLayout_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TooDeepLayout</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_TooDeepLayout_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseCompoundDrawables_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseCompoundDrawables</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UseCompoundDrawables_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseOfBundledGooglePlayServices_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseOfBundledGooglePlayServices</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UseOfBundledGooglePlayServices_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StringFormatTrivial_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StringFormatTrivial</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_StringFormatTrivial_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AssertionSideEffect_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AssertionSideEffect</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_AssertionSideEffect_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DuplicateStrings_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DuplicateStrings</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_DuplicateStrings_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ExpensiveAssertion_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ExpensiveAssertion</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_ExpensiveAssertion_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LaunchActivityFromNotification_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LaunchActivityFromNotification</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_LaunchActivityFromNotification_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NotificationTrampoline_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NotificationTrampoline</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_NotificationTrampoline_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AutoboxingStateCreation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AutoboxingStateCreation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_AutoboxingStateCreation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AutoboxingStateValueProperty_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AutoboxingStateValueProperty</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_AutoboxingStateValueProperty_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FrequentlyChangedStateReadInComposition_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FrequentlyChangedStateReadInComposition</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_FrequentlyChangedStateReadInComposition_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#KaptUsageInsteadOfKsp_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#BuildOptimization_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KaptUsageInsteadOfKsp</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_KaptUsageInsteadOfKsp_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NotifyDataSetChanged_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NotifyDataSetChanged</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_NotifyDataSetChanged_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnnecessaryArrayInit_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnnecessaryArrayInit</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UnnecessaryArrayInit_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SyntheticAccessor_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SyntheticAccessor</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_SyntheticAccessor_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseOfNonLambdaOffsetOverload_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseOfNonLambdaOffsetOverload</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Lint_UseOfNonLambdaOffsetOverload_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Lint_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientKeySetIterator_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientKeySetIterator</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_InefficientKeySetIterator_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_InefficientKeySetIterator_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InvariantCall_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InvariantCall</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_InvariantCall_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#IPCOnUIThread_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IPCOnUIThread</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_IPCOnUIThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RegexOpOnUIThread_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RegexOpOnUIThread</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_RegexOpOnUIThread_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ExpensiveExecutionTime_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ExpensiveExecutionTime</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_ExpensiveExecutionTime_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HugeSharedStringConstant_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HugeSharedStringConstant</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_HugeSharedStringConstant_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BlockingMethodsOnURL_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#RPCIPC_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BlockingMethodsOnURL</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BlockingMethodsOnURL_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ExplicitGarbageCollection_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ExplicitGarbageCollection</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_ExplicitGarbageCollection_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BoxedPrimitiveToString_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BoxedPrimitiveToString</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BoxedPrimitiveToString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_BoxedPrimitiveToString_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BoxedPrimitiveForParsing_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BoxedPrimitiveForParsing</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BoxedPrimitiveForParsing_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BoxedPrimitiveForCompare_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BoxedPrimitiveForCompare</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BoxedPrimitiveForCompare_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnboxedAndCorecedForTernaryOperator_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnboxedAndCorecedForTernaryOperator</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UnboxedAndCorecedForTernaryOperator_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnboxingImmediatelyReboxed_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToLanguage rdf:resource="#Kotlin_Language"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnboxingImmediatelyReboxed</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UnboxingImmediatelyReboxed_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BoxingImmediatelyUnboxed_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BoxingImmediatelyUnboxed</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BoxingImmediatelyUnboxed_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BoxingImmediatelyUnboxedToPerformCoercion_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BoxingImmediatelyUnboxedToPerformCoercion</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_BoxingImmediatelyUnboxedToPerformCoercion_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NewForGetClass_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NewForGetClass</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_NewForGetClass_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NextIntViaNextDouble_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NextIntViaNextDouble</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_NextIntViaNextDouble_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnusedField_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnusedField</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UnusedField_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnreadField_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnreadField</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UnreadField_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UncalledPrivateMethod_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UncalledPrivateMethod</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UncalledPrivateMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseStringBufferConcatenation_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseStringBufferConcatenation</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UseStringBufferConcatenation_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ElementsGetLengthInLoop_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ElementsGetLengthInLoop</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_ElementsGetLengthInLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Infer_ElementsGetLengthInLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Infer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PrepareStatementInLoop_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PrepareStatementInLoop</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_PrepareStatementInLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PatternCompileInLoop_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PatternCompileInLoop</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_PatternCompileInLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InefficientLastIndexOf_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InefficientLastIndexOf</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_InefficientLastIndexOf_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnnecessaryMath_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnnecessaryMath</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs_UnnecessaryMath_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BloatedSynchronizedBlock_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#Concurrency_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BloatedSynchronizedBlock</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_BloatedSynchronizedBlock_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DubiousListCollection_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DubiousListCollection</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_DubiousListCollection_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DubiousSetofCollections_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DubiousSetofCollections</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_DubiousSetofCollections_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ContainsOnCollectedStream_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContainsOnCollectedStream</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ContainsOnCollectedStream_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AvoidSizeOnCollectedStream_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AvoidSizeOnCollectedStream</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_AvoidSizeOnCollectedStream_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseFindFirst_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseFindFirst</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_UseFindFirst_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ExecutorNotShuttingDown_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ExecutorNotShuttingDown</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ExecutorNotShuttingDown_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#DoubleBufferCopy_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataAccess_Category"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DoubleBufferCopy</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_DoubleBufferCopy_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ListIndexIterating_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ListIndexIterating</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ListIndexIterating_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LogToStringParameter_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LogToStringParameter</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_LogToStringParameter_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LogAppendedStringInFormat_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LogAppendedStringInFormat</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_LogAppendedStringInFormat_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LocalSynchronizedCollection_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#Concurrency_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LocalSynchronizedCollection</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_LocalSynchronizedCollection_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseSingletonList_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseSingletonList</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_UseSingletonList_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#RunFinalization_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <hasIssueCategory rdf:resource="#APIMisuse_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RunFinalization</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_RunFinalization_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CallingSizeOnSubContainer_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CallingSizeOnSubContainer</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_CallingSizeOnSubContainer_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ContainsKeyBeforeGet_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContainsKeyBeforeGet</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ContainsKeyBeforeGet_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GetBeforeRemove_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GetBeforeRemove</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_GetBeforeRemove_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NeedlessInstanceRetrieval_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NeedlessInstanceRetrieval</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_NeedlessInstanceRetrieval_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NeedlessMemberCollectionSynchronization_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NeedlessMemberCollectionSynchronization</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_NeedlessMemberCollectionSynchronization_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#OptionalPrimitiveVariantPreferred_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OptionalPrimitiveVariantPreferred</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_OptionalPrimitiveVariantPreferred_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#OptionalIssuesUsesImmediateExecution_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OptionalIssuesUsesImmediateExecution</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_OptionalIssuesUsesImmediateExecution_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#InstanceBasedThreadLocal_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#Concurrency_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InstanceBasedThreadLocal</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_InstanceBasedThreadLocal_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PossibleMemoryBloat_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#ResourceManagement_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PossibleMemoryBloat</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_PossibleMemoryBloat_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#PreSizeCollections_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PreSizeCollections</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_PreSizeCollections_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SubOptimalCollectionSizing_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SubOptimalCollectionSizing</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_SubOptimalCollectionSizing_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#StaticArrayCreatedInMethod_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">StaticArrayCreatedInMethod</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_StaticArrayCreatedInMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SubOptimalExpressionOrder_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SubOptimalExpressionOrder</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_SubOptimalExpressionOrder_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_SQLInLoop_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ContainsBeforeAdd_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContainsBeforeAdd</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ContainsBeforeAdd_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ContainsBeforeRemove_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ContainsBeforeRemove</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_ContainsBeforeRemove_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#TailRecursion_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TailRecursion</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_TailRecursion_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseAddAll_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseAddAll</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_UseAddAll_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UseEnumCollections_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <hasIssueCategory rdf:resource="#ObsoleteSolution_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UseEnumCollections</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_UseEnumCollections_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnjitableMethod_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnjitableMethod</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spotbugs-fbinfer_UnjitableMethod_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Spotbugs-fbinfer_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ArrayPrimitive_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ArrayPrimitive</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_ArrayPrimitive_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CouldBeSequence_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#SuboptimalAlgorithm_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CouldBeSequence</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_CouldBeSequence_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ForEachOnRange_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#GeneralProblem_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ForEachOnRange</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_ForEachOnRange_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SpreadOperator_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Memory_Impact"/>
+  <hasIssueCategory rdf:resource="#DataManipulation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SpreadOperator</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_SpreadOperator_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnnecessaryPartOfBinaryExpression_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnnecessaryPartOfBinaryExpression</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_UnnecessaryPartOfBinaryExpression_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#UnnecessaryTypeCasting_Issue">
+  <rdf:type rdf:resource="#PerformanceIssue"/>
+  <appliesToPlatform rdf:resource="#Universal_Platform"/>
+  <hasPerformanceImpact rdf:resource="#Runtime_Impact"/>
+  <hasIssueCategory rdf:resource="#CodeSmell_Category"/>
+  <hasIssueCategory rdf:resource="#UnnecessaryComputation_Category"/>
+  <issueID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnnecessaryTypeCasting</issueID>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Detekt_UnnecessaryTypeCasting_Detection">
+  <rdf:type rdf:resource="#IssueDetection"/>
+  <detectedBy rdf:resource="#Detekt_Tool"/>
+  <appliesToLanguage rdf:resource="#Java_Language"/>
+  <appliesToPlatform rdf:resource="#Android_Platform"/>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>
